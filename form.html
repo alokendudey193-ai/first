@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Order Form</title>
+  <link rel="stylesheet" href="form.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+
+    .form-container {
+      max-width: 600px;
+      background: #fff;
+      padding: 25px;
+      border-radius: 8px;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .form-container h3 {
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 5px;
+      margin-bottom: 15px;
+      color: #444;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    button {
+      padding: 10px 18px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 15px;
+      margin-right: 10px;
+    }
+
+    .btn-submit {
+      background: #007bff;
+      color: #fff;
+    }
+
+    .btn-reset {
+      background: #dc3545;
+      color: #fff;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Product Order Form</h1>
+
+  <form class="form-container" action="final.html">
+
+    <h3>Customer Information</h3>
+
+    <div class="form-group">
+      <label for="fullName">Full Name *</label>
+      <input type="text" id="fullName" name="fullName" required placeholder="Enter full name">
+    </div>
+
+    <div class="form-group">
+      <label for="orderNumber">Order Number</label>
+      <input type="text" id="orderNumber" name="orderNumber" placeholder="Optional">
+    </div>
+
+    <div class="form-group">
+      <label for="phone">Phone Number *</label>
+      <input type="tel" id="phone" name="phone" >
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email *</label>
+      <input type="email" id="email" name="email" required placeholder="example@domain.com">
+    </div>
+
+    <h3>Product Details</h3>
+
+    <div class="form-group">
+      <label for="productName">Product Name *</label>
+      <input type="text" id="productName" name="productName" required>
+    </div>
+
+    <div class="form-group">
+      <label for="productId">Product ID (if applicable)</label>
+      <input type="text" id="productId" name="productId">
+    </div>
+
+    <div class="form-group">
+      <label for="quantity">Quantity *</label>
+      <input type="number" id="quantity" name="quantity" required min="1">
+    </div>
+
+    <div class="form-group">
+      <label for="price">Price Per Unit ($)</label>
+      <input type="number" id="price" name="price" step="0.01" min="0">
+    </div>
+
+    <div class="form-group">
+      <label for="paymentMethod">Payment Method *</label>
+      <select id="paymentMethod" name="paymentMethod" required>
+        <option value="">Select</option>
+        <option>Credit Card</option>
+        <option>Debit Card</option>
+        <option>Bank Transfer</option>
+        <option>Cash on Delivery</option>
+        <option>UPI / Digital Wallet</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="totalPrice">Total Price ($)</label>
+      <input type="number" id="totalPrice" name="totalPrice" readonly>
+    </div>
+
+    <div class="form-group">
+      <label for="notes">Additional Notes or Instructions</label>
+      <textarea id="notes" name="notes" rows="3"></textarea>
+    </div>
+
+    <button type="submit" class="btn-submit">Submit</button>
+    <button type="reset" class="btn-reset">Cancel</button>
+
+  </form>
+
+</body>
+</html>

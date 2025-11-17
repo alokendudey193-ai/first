@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Form Submission</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: linear-gradient(135deg, #f7c14a, #e48f18);
+        animation: bgGradient 10s ease-in-out infinite alternate;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Verdana", sans-serif;
+    }
+
+    @keyframes bgGradient {
+        0% { background-position: left; }
+        100% { background-position: right; }
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        border-radius: 15px;
+        padding: 40px 60px;
+        text-align: center;
+        color: #ffffff;
+        box-shadow: 0 6px 30px rgba(0,0,0,0.25);
+        animation: fadeIn 1.2s ease-out;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+        font-size: 2.2em;
+        margin-bottom: 20px;
+        font-weight: 600;
+        letter-spacing: 1px;
+    }
+
+    button {
+        padding: 12px 30px;
+        font-size: 1.1em;
+        font-weight: 600;
+        color: white;
+        background: #0078d7;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.25s ease;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    button:hover {
+        background: #005fa3;
+        transform: translateY(-3px);
+    }
+
+    a {
+        color: inherit;
+        text-decoration: none;
+    }
+</style>
+</head>
+
+<body>
+    <div class="card">
+        <h1>Your form has been submitted</h1>
+        <button><a href="index.html">Return Home</a></button>
+    </div>
+</body>
+</html>
